@@ -108,7 +108,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       // Open mailto (client still needs to press Send)
       const subject = encodeURIComponent(`Commission Enquiry — ${name}`);
-      window.location.href = `mailto:hello@theinnerreflection.com?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:thefirsttakels@gmail.com?subject=${subject}&body=${body}`;
 
       // Show confirmation
       success.classList.add("show");
